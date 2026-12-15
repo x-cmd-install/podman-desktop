@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1172,
       "digest": "sha256:7c85edb8a37d469eec847c16a8c0028686d5f70e6e6326f54b65b27eeb5b7430",
-      "download_count": 1126950,
+      "download_count": 1200858,
       "created_at": "2026-11-18T22:22:31Z",
       "updated_at": "2026-11-18T22:22:32Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/latest-mac.yml"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 694,
       "digest": "sha256:0ac7fae294ddf462bbb3d5a13422332d4aa5f470bb0dfba18ed89592f7b40e4d",
-      "download_count": 1116742,
+      "download_count": 1190891,
       "created_at": "2026-11-18T20:56:30Z",
       "updated_at": "2026-11-18T20:56:30Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/latest.yml"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 243117702,
       "digest": "sha256:ac35c0adf00c526852a6a5dfe4838eaad5b3413262452dbb31b6dededa5cf596",
-      "download_count": 27973,
+      "download_count": 29307,
       "created_at": "2026-11-18T22:13:47Z",
       "updated_at": "2026-11-18T22:13:57Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 254375,
       "digest": "sha256:39df905ba0cdb661499fbe691d6c9d513d2c74ce5a61bf1aad146301f48002a7",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-11-18T22:13:47Z",
       "updated_at": "2026-11-18T22:13:47Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.dmg.blockmap"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 158903200,
       "digest": "sha256:fc012bc06d12a345b4afd2038c06b0b35eb86b3d38317a0659c805aa9eac939a",
-      "download_count": 262,
+      "download_count": 275,
       "created_at": "2026-11-18T20:55:24Z",
       "updated_at": "2026-11-18T20:55:29Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 164572694,
       "digest": "sha256:6eaecf04899a858ca81e769298e7c928080335bff5834bfef07dd7f553035d5f",
-      "download_count": 161,
+      "download_count": 170,
       "created_at": "2026-11-18T20:54:11Z",
       "updated_at": "2026-11-18T20:54:17Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 236896935,
       "digest": "sha256:69a744145dc43452077d3d6c9e38cd21c088097c6b6e289d236e427420974a9d",
-      "download_count": 25175,
+      "download_count": 26509,
       "created_at": "2026-11-18T22:14:15Z",
       "updated_at": "2026-11-18T22:14:26Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 247299,
       "digest": "sha256:69e8e918599b87788be891f8fd35138f5fbbe8f1297c3be8ceb2f1ad5c2537be",
-      "download_count": 18951,
+      "download_count": 19938,
       "created_at": "2026-11-18T22:14:15Z",
       "updated_at": "2026-11-18T22:14:15Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-arm64.zip.blockmap"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 159180496,
       "digest": "sha256:1d6f10519d93f0535609315d28fe7af4188b94732daa113e85d777c1cd771f35",
-      "download_count": 933,
+      "download_count": 989,
       "created_at": "2026-11-18T20:56:18Z",
       "updated_at": "2026-11-18T20:56:23Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-arm64.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 166615536,
       "digest": "sha256:ede10a7e779c166bc7332ca790c82e17e2a74a249c40dedee145700d547254b1",
-      "download_count": 60302,
+      "download_count": 63185,
       "created_at": "2026-11-18T20:56:15Z",
       "updated_at": "2026-11-18T20:56:24Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup-x64.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 325097760,
       "digest": "sha256:6f4088d343cd23da4cfa928b7cefb628ed774e6ac1e62410e0869cc8d845d449",
-      "download_count": 9506,
+      "download_count": 10238,
       "created_at": "2026-11-18T20:56:19Z",
       "updated_at": "2026-11-18T20:56:30Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 341385,
       "digest": "sha256:b67c241476de9ea8327a6bb90d22f5d5ae19a0d949fb88cbdf094a116b8a2379",
-      "download_count": 1057,
+      "download_count": 1134,
       "created_at": "2026-11-18T20:56:19Z",
       "updated_at": "2026-11-18T20:56:19Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-setup.exe.blockmap"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 425900163,
       "digest": "sha256:bb154ed42e06f5b6e434076dfddd63b673f71ea1cde8b0f4918acfa016bf51a3",
-      "download_count": 21063,
+      "download_count": 22191,
       "created_at": "2026-11-18T22:21:22Z",
       "updated_at": "2026-11-18T22:21:36Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-universal.dmg"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 443615,
       "digest": "sha256:29ee52465b849fba6ea48976d9288a60b11fb5fe8054471d24c19cbfae649ffb",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-18T22:20:34Z",
       "updated_at": "2026-11-18T22:20:34Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-universal.dmg.blockmap"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 416352089,
       "digest": "sha256:c16db1e6c6f5e3c0deb4a2c002200d9b65ad1afc3958051934d597773c3126bf",
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2026-11-18T22:22:15Z",
       "updated_at": "2026-11-18T22:22:31Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-universal.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 251288691,
       "digest": "sha256:4f5f4bfd55d187de364b6b5691d3069fa3de62e230bf1dc9d618388fef8e9e47",
-      "download_count": 3366,
+      "download_count": 3584,
       "created_at": "2026-11-18T22:08:44Z",
       "updated_at": "2026-11-18T22:08:53Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.dmg"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 264750,
       "digest": "sha256:1ad62ca731325ab892910ba310e3bda8ba4c2bd906c6c0675f99856fdb6ac1b6",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-18T22:08:44Z",
       "updated_at": "2026-11-18T22:08:44Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.dmg.blockmap"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 166337816,
       "digest": "sha256:a7c29e75cc13aa7b5798eb5a5d5571852ea7edf24470c6bf88e23cecd63544fb",
-      "download_count": 621,
+      "download_count": 657,
       "created_at": "2026-11-18T20:55:26Z",
       "updated_at": "2026-11-18T20:55:31Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.exe"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 163622753,
       "digest": "sha256:9805871c4a5e4124b1bc0a7a7e411c2814214751a9dc7054d908add9ed405aa8",
-      "download_count": 1142,
+      "download_count": 1217,
       "created_at": "2026-11-18T20:54:37Z",
       "updated_at": "2026-11-18T20:54:42Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 244969154,
       "digest": "sha256:6e729f43e73364def71b299223767749825607ca34a0a87ccf65a21e61a14402",
-      "download_count": 953,
+      "download_count": 992,
       "created_at": "2026-11-18T22:09:18Z",
       "updated_at": "2026-11-18T22:09:29Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 257535,
       "digest": "sha256:fcc2c46767acee0dd2074222d6493ae672668991feb178ae6481605ca0d87af4",
-      "download_count": 614,
+      "download_count": 638,
       "created_at": "2026-11-18T22:09:11Z",
       "updated_at": "2026-11-18T22:09:12Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.zip.blockmap"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 324820272,
       "digest": "sha256:6d9f359eeee70173f2c1762be144128fb54f4b5a18c1b44d2eb18caf3667bb46",
-      "download_count": 1201,
+      "download_count": 1234,
       "created_at": "2026-11-18T20:55:31Z",
       "updated_at": "2026-11-18T20:55:40Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0.exe"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 120031104,
       "digest": "sha256:6d177fd676cc2c28de829bec7d1c44c943185bce0dd30cc41bbaf694a2e7b4e9",
-      "download_count": 1782,
+      "download_count": 1906,
       "created_at": "2026-11-18T20:54:20Z",
       "updated_at": "2026-11-18T20:54:23Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0.flatpak"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 1190916813,
       "digest": "sha256:096cdd55037bde8ced3634a918f11bee72c18473b5155915a5d401cd74ec4eb3",
-      "download_count": 923,
+      "download_count": 977,
       "created_at": "2026-11-18T23:48:39Z",
       "updated_at": "2026-11-18T23:49:32Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-arm64.dmg"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 399376648,
       "digest": "sha256:e8aca6d95f12562622cde6a38a228475451ed2f9345136599a08a75fe9c9f537",
-      "download_count": 79,
+      "download_count": 85,
       "created_at": "2026-11-18T20:57:12Z",
       "updated_at": "2026-11-18T20:57:22Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-arm64.exe"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 1183667516,
       "digest": "sha256:86e6baea1ad568be31b9ab20abebfc6b1c746f612697095ec889fa564f2f3269",
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2026-11-18T23:50:19Z",
       "updated_at": "2026-11-18T23:51:05Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-arm64.zip"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 399653952,
       "digest": "sha256:e9cdbe45fe6bfe6c4bc2a221589a2938dc0d5344b2ad9660d0d9732a4803eaa3",
-      "download_count": 88,
+      "download_count": 96,
       "created_at": "2026-11-18T20:58:34Z",
       "updated_at": "2026-11-18T20:59:20Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup-arm64.exe"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 421906104,
       "digest": "sha256:6593bf5325ae75efb9622a71798b100cb5612e7ba97799627b3fe5d7ca851aff",
-      "download_count": 447,
+      "download_count": 474,
       "created_at": "2026-11-18T20:58:50Z",
       "updated_at": "2026-11-18T20:59:17Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup-x64.exe"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 441105,
       "digest": "sha256:c4f9e078094fb97c87f861ba4f61213836ba284e50fced5e661c03e51f19db8a",
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2026-11-18T20:58:50Z",
       "updated_at": "2026-11-18T20:58:50Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup-x64.exe.blockmap"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 820861736,
       "digest": "sha256:a984807733df564cbf91537a7a7f465bc1dedebb6ec325d3bba8806673b77c49",
-      "download_count": 95,
+      "download_count": 100,
       "created_at": "2026-11-18T20:59:07Z",
       "updated_at": "2026-11-18T20:59:33Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-setup.exe"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 1260256938,
       "digest": "sha256:0d1735cb38a7dbdd68e8b85cec2add230a49e424b94c96946e8042abff5077e2",
-      "download_count": 536,
+      "download_count": 570,
       "created_at": "2026-11-18T23:40:06Z",
       "updated_at": "2026-11-18T23:41:03Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-x64.dmg"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 1307059,
       "digest": "sha256:98db9146114cefeece16f5c2cde5d2f035b7d662ea9adae8252dd656da6b6aa6",
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2026-11-18T23:40:06Z",
       "updated_at": "2026-11-18T23:40:07Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-x64.dmg.blockmap"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 421628384,
       "digest": "sha256:148ee7b2dc7f3bc983df55d21a6f9e1398b3641f61b2ee2edcb4885193c1995a",
-      "download_count": 94,
+      "download_count": 103,
       "created_at": "2026-11-18T20:57:09Z",
       "updated_at": "2026-11-18T20:57:20Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-x64.exe"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 1252650127,
       "digest": "sha256:ac75b3f69a7ad53b13599ea8e93beedd6b21bb1cf4f1029435f0c17e0e0ae502",
-      "download_count": 88,
+      "download_count": 93,
       "created_at": "2026-11-18T23:41:53Z",
       "updated_at": "2026-11-18T23:42:39Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0-x64.zip"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 820584304,
       "digest": "sha256:b667851177608b56f4efa9edab9384b2d1a6f8ca9d7715c7053191b3a74ddf0e",
-      "download_count": 83,
+      "download_count": 88,
       "created_at": "2026-11-18T20:57:19Z",
       "updated_at": "2026-11-18T20:57:41Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-airgap-1.31.0.exe"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 448438823,
       "digest": "sha256:c4d4426c7f17ddfc1ddb98daf66a6e205b88c853c904d7b805dd34a8181b4ea0",
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2026-11-18T23:53:11Z",
       "updated_at": "2026-11-18T23:53:32Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/store-cache-pnpm-amd64.tgz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 440795163,
       "digest": "sha256:7661e8dc4c133d235e9896091ddc3b05c2668241ca1bb963a874d32000f9a2cb",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-11-18T23:54:18Z",
       "updated_at": "2026-11-18T23:54:35Z",
       "browser_download_url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/store-cache-pnpm-arm64.tgz"
