@@ -14,14 +14,14 @@ x install podman-desktop
 
 ## Code insight
 
-Total: **322,617** lines of code across **2546** files in the top 5 languages.
+Total: **323,237** lines of code across **2554** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 228,518 | 47,870 | 44,057 | 1781 |
-| Json | 36,310 | 0 | 11 | 77 |
+| TypeScript | 229,137 | 48,023 | 44,197 | 1789 |
+| Json | 36,309 | 0 | 11 | 77 |
 | Yaml | 30,241 | 359 | 5,131 | 23 |
-| Svelte | 20,804 | 270 | 1,351 | 632 |
+| Svelte | 20,806 | 270 | 1,351 | 632 |
 | Tsx | 2,391 | 124 | 166 | 33 |
 
 ## Source
@@ -38,22 +38,22 @@ Total: **322,617** lines of code across **2546** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,270 · **Forks**: 605 · **Open issues**: 7,410 · **Contributors**: 205
+- **Stars**: 8,272 · **Forks**: 606 · **Open issues**: 7,417 · **Contributors**: 205
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 11389 · **Open PRs**: 104 · **Closed issues**: 6646 · **Open issues**: 764 · **Commits**: 12185
+- **Releases**: 97 · **Merged PRs**: 11405 · **Open PRs**: 102 · **Closed issues**: 6654 · **Open issues**: 763 · **Commits**: 12202
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 44 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 44 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -105,6 +105,16 @@ Total: **322,617** lines of code across **2546** files in the top 5 languages.
 | [store-cache-pnpm-amd64.tgz](https://github.com/containers/podman-desktop/releases/download/v1.31.0/store-cache-pnpm-amd64.tgz) | 427.7 MiB | `native/linux/x64` |
 | [store-cache-pnpm-arm64.tgz](https://github.com/containers/podman-desktop/releases/download/v1.31.0/store-cache-pnpm-arm64.tgz) | 420.4 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/podman-desktop). **6** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.30.7` | ⚠️ outdated |
+| Fedora rawhide | `1.31.0` | ✅ latest |
+| Nix unstable | `1.31.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for podman-desktop lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `podman-desktop` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +124,4 @@ Install metadata for podman-desktop lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:53:45Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:42:27Z._
