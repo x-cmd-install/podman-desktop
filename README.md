@@ -14,14 +14,14 @@ x install podman-desktop
 
 ## Code insight
 
-Total: **323,237** lines of code across **2554** files in the top 5 languages.
+Total: **324,481** lines of code across **2562** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 229,137 | 48,023 | 44,197 | 1789 |
+| TypeScript | 230,346 | 48,286 | 44,408 | 1799 |
 | Json | 36,309 | 0 | 11 | 77 |
-| Yaml | 30,241 | 359 | 5,131 | 23 |
-| Svelte | 20,806 | 270 | 1,351 | 632 |
+| Yaml | 30,320 | 359 | 5,141 | 23 |
+| Svelte | 20,762 | 269 | 1,346 | 630 |
 | Tsx | 2,391 | 124 | 166 | 33 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **323,237** lines of code across **2554** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.31.0` (2026-11-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-25
 - **Assets in release**: 45
 
 ## Popularity
 
-- **Stars**: 8,275 · **Forks**: 607 · **Open issues**: 7,417 · **Contributors**: 205
+- **Stars**: 8,296 · **Forks**: 611 · **Open issues**: 7,419 · **Contributors**: 205
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 11405 · **Open PRs**: 106 · **Closed issues**: 6654 · **Open issues**: 763 · **Commits**: 12202
+- **Releases**: 97 · **Merged PRs**: 11442 · **Open PRs**: 116 · **Closed issues**: 6659 · **Open issues**: 760 · **Commits**: 12239
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 44 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 44 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for podman-desktop lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:29:33Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:26:32Z._
