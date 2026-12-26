@@ -38,22 +38,22 @@ Total: **324,481** lines of code across **2562** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,296 · **Forks**: 611 · **Open issues**: 7,419 · **Contributors**: 205
+- **Stars**: 8,296 · **Forks**: 610 · **Open issues**: 7,419 · **Contributors**: 205
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 11442 · **Open PRs**: 116 · **Closed issues**: 6659 · **Open issues**: 760 · **Commits**: 12239
+- **Releases**: 97 · **Merged PRs**: 11442 · **Open PRs**: 118 · **Closed issues**: 6660 · **Open issues**: 759 · **Commits**: 12239
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 44 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 44 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for podman-desktop lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:26:32Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:23:56Z._
