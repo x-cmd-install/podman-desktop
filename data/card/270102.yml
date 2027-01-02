@@ -1,0 +1,188 @@
+about:
+  description: "Podman Desktop is the best free and open source tool to work with Containers and Kubernetes for developers. Get an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from your desktop."
+  license: Apache-2.0
+  homepage: https://podman-desktop.io
+  head: b8d69a0
+  archived: false
+  latestVersion: "v1.31.0"
+  latestRelease: "v1.31.0"
+  latestPrerelease: "v1.30.6"
+  collectedAt: 2027-01-02T05:28:33Z
+timeline:
+  created: 2022-03-03
+  lastCommit: 2026-12-31
+  lastVersion: 2026-11-18
+  lastRelease: 2026-11-18
+  lastPrerelease: 2026-11-12
+popularity:
+  star: 8310
+  watcher: 54
+  fork: 611
+  release: 97
+  contributor: 207
+  pullRequest: 12984
+  issue: 7421
+language:
+  TypeScript: 11342302
+  Svelte: 1975924
+  MDX: 1625035
+  JavaScript: 104246
+  Shell: 58725
+  PowerShell: 22555
+  CSS: 13406
+  Dockerfile: 4979
+  Mustache: 3538
+  NSIS: 1937
+  HTML: 470
+totalBytes: 15153117
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-11-03
+    release: 3
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-10-04
+    release: 5
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-07-06
+    release: 14
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2026-01-07
+    release: 23
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-12
+    release: 44
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 97
+  mergedPR: 11477
+  openPR: 122
+  closedIssue: 6713
+  openIssue: 708
+  commit: 12274
+---
+path: /home/runner/.x-repo/github.com/containers/podman-desktop
+collectedAt: 2027-01-02T05:39:53Z
+loc:
+  TypeScript:
+    code: 230513
+    comments: 48276
+    blanks: 44438
+    files: 1799
+  Json:
+    code: 36309
+    comments: 0
+    blanks: 11
+    files: 77
+  Yaml:
+    code: 30170
+    comments: 359
+    blanks: 5109
+    files: 23
+  Svelte:
+    code: 20762
+    comments: 269
+    blanks: 1346
+    files: 630
+  Tsx:
+    code: 2391
+    comments: 124
+    blanks: 166
+    files: 33
+  JavaScript:
+    code: 1838
+    comments: 594
+    blanks: 217
+    files: 30
+  Svg:
+    code: 1371
+    comments: 9
+    blanks: 8
+    files: 48
+  Sh:
+    code: 653
+    comments: 226
+    blanks: 132
+    files: 10
+  Css:
+    code: 330
+    comments: 77
+    blanks: 65
+    files: 4
+  Mustache:
+    code: 106
+    comments: 0
+    blanks: 14
+    files: 5
+  Bitbake:
+    code: 42
+    comments: 18
+    blanks: 16
+    files: 3
+  Html:
+    code: 13
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3649
+    blanks: 1683
+    files: 33
+  Text:
+    code: 0
+    comments: 17
+    blanks: 0
+    files: 3
+total:
+  code: 349613
+  comments: 55310
+  blanks: 57694
+  files: 2699
+---
+
+---
+  - fsevents.node
+  - ShipIt
+  - Squirrel
+  - chrome_crashpad_handler
+  - app_shim_loader
+  - Electron Framework
+  - Podman Desktop Helper (Plugin)
+  - Podman Desktop Helper
+  - Podman Desktop Helper (GPU)
+  - Mantle
+  - Podman Desktop Helper (Renderer)
+  - ReactiveObjC
+  - Podman Desktop
